@@ -1,0 +1,114 @@
+body
+{
+     background-color: rgb(148, 206, 228);
+}
+.hd
+{
+    background-color: rgb(96, 174, 222);
+    text-align: center;
+    text-transform: uppercase;
+    margin:auto;
+    height: 70;
+    font-size: 20;
+}
+.hd:hover
+{
+ background-color: rgb(86, 122, 186);
+}
+.dh2
+{
+   text-transform: uppercase;
+    background-color: rgb(96, 174, 222);
+   width:270;
+   text-align: center;
+   font-size: 19;
+}
+.dh2:hover
+{
+ background-color: rgb(86, 122, 186);
+}
+.dp1
+{
+ font-size: 26;
+ background-color: rgb(96, 174, 222);
+ color:rgb(0, 51, 128);
+letter-spacing: 5px;
+line-height: 40px;
+}
+.dp1:hover
+{
+    background-color: rgb(86, 122, 186);
+}
+.dbody
+{
+ background-image:url(../images/AI\ center.jpeg);
+ background-position: center;
+ height:800;
+ background-repeat: no-repeat;
+ background-attachment: fixed;
+ background-size: cover;
+ color: white;
+}
+.dpandwords
+{ 
+    width:700; height: 750;
+    text-align: center;
+    margin: auto;
+    background-color: rgb(96,174,222);
+    border-radius: 10px;
+}
+.profile
+{
+ width: 150px; height: 150px;
+ border-radius: 50%;
+ background-position: center;
+ background-attachment: fixed;
+ background-size: cover;
+ margin:auto
+}
+.name
+{
+ text-transform:uppercase;
+ font-size: 25px;
+ color:white
+}
+.nameandnamecontent
+{
+text-transform: uppercase;
+ color:white;
+ font-size: 25;
+}
+.nameandnamecontent:hover
+{
+ background-color: rgb(86, 122, 186);
+}
+.nameandnamecontent
+{
+    line-height:35px;
+}
+.whats
+{
+    width:80px;  height: 80px;
+    border-radius: 50%;
+    margin-top: 40px;
+}
+.face
+{
+    width:80px;  height: 80px;
+    border-radius: 50%;
+    margin-top: 40px;
+}
+.link
+{
+    width:80px;  height: 80px;
+    border-radius: 50%;
+    margin-top: 40px;
+}
+.insta
+{
+    width:80px;  height: 80px;
+    border-radius: 50%;
+    margin-top: 40px;
+}
+
+ 
